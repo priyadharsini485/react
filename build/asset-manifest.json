@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/static/css/main.fbfb0cf1.css",
+    "main.js": "/static/js/main.232a3fbe.js",
+    "static/js/453.c7266bf1.chunk.js": "/static/js/453.c7266bf1.chunk.js",
+    "static/media/LO-HPBanner-Desktop-2048x1260-Final1.jpg": "/static/media/LO-HPBanner-Desktop-2048x1260-Final1.7758d86d76cd7248d96e.jpg",
+    "static/media/BWD-HPBanner-Desktop-2048x1260.jpg": "/static/media/BWD-HPBanner-Desktop-2048x1260.042d2a7f05b391cb192c.jpg",
+    "static/media/DPBBS-HPBanner-Desktop-2048x1260.jpg": "/static/media/DPBBS-HPBanner-Desktop-2048x1260.5a47b6447f86e088a281.jpg",
+    "static/media/WBHQ24-Q1-2025-HBCB-HPBanner-Desktop-2048x12602.jpg": "/static/media/WBHQ24-Q1-2025-HBCB-HPBanner-Desktop-2048x12602.1a272f29bb43429e01cc.jpg",
+    "static/media/CategoryTile-Chicken216.png": "/static/media/CategoryTile-Chicken216.b81bd486d183c48a0f17.png",
+    "static/media/CategoryTile-ATF215.png": "/static/media/CategoryTile-ATF215.f05e6abd66c73bbebd96.png",
+    "static/media/CategoryTile-Burgers2113 - Copy.png": "/static/media/CategoryTile-Burgers2113 - Copy.3246fb81d758e5be5fd1.png",
+    "static/media/CategoryTile-Breakfast216.png": "/static/media/CategoryTile-Breakfast216.72895bce08787f1fbc47.png",
+    "index.html": "/index.html",
+    "main.fbfb0cf1.css.map": "/static/css/main.fbfb0cf1.css.map",
+    "main.232a3fbe.js.map": "/static/js/main.232a3fbe.js.map",
+    "453.c7266bf1.chunk.js.map": "/static/js/453.c7266bf1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fbfb0cf1.css",
+    "static/js/main.232a3fbe.js"
+  ]
+}
